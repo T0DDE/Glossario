@@ -2,9 +2,11 @@
 
 ## Indice
 
+- [AAC](#aac)
 - [AFRR](#afrr)
 - [AMR](#amr)
 - [APG](#apg)
+- [ATC](#atc)
 - [BESS](#bess)
 - [BRP](#brp)
 - [BZB](#bzb)
@@ -55,6 +57,7 @@
 - [RR](#rr)
 - [RSC](#rsc)
 - [RTE](#rte)
+- [SAS](#sas)
 - [SDAC](#sdac)
 - [SIDC](#sidc)
 - [SOB](#sob)
@@ -63,6 +66,13 @@
 - [TSO](#tso)
 - [TTF](#ttf)
 - [XBID](#xbid)
+
+---
+
+## AAC
+**Significato:** Already Allocated Capacity
+
+La quota di capacità di trasmissione su una linea di interconnessione che è già stata impegnata o assegnata in sessioni di mercato precedenti.
 
 ---
 
@@ -99,6 +109,13 @@ Le aFRR rappresentano uno degli strumenti fondamentali per mantenere la stabilit
 **Significato:** Austrian Power Grid
 
 TSO austriaco.
+
+---
+
+## ATC
+**Significato:** Available Transfer Capacity
+
+Si calcola sottraendo alla NTC il flusso netto delle nomine di import ed export effettuate fino a quel momento (la AAC), secondo la convenzione per cui alle nomine in *import* viene attribuito segno *negativo*, mentre a quelle in *export* segno *positivo*: flussi concordi si sommano, flusi discordi si sottraggono.
 
 ---
 
@@ -544,6 +561,13 @@ Gli RSC si sono evoluti in Regional Coordination Centers (RCC) in Europa, miglio
 **Significato:** Réseau de Transport d'Électricité
 
 TSO francese.
+
+---
+
+## SAS
+**Significato:** Scheduling Area Schedule
+
+Documento contenente tutte le nomine inserite sul sistema fino a quel momento per la capacità long-term per entrambe le direzioni dell'interconnector preso in considerazione. Viene scambiato tra i due TSO, anche a valle dei mercati successivi, e l'ultimo SAS scambiato conterrà le nomine effetuate su tutti i mercati. Alle 13:00 si invia la copia del SAS scambiato alle 8:30 anche a JAO, con il quale sarà in grado di calcolare l'eventuale remunerazione spettante secondo il meccanismo dello UIOSI.
 
 ---
 
