@@ -63,6 +63,7 @@
 - [TSO](#tso)
 - [TTF](#ttf)
 - [XBID](#xbid)
+- [XBN](#xbn)
 
 ---
 
@@ -657,5 +658,10 @@ Esempio:
 Nel contesto italiano, gli operatori possono sottomettere offerte per portafoglio e devono successivamente nominare entro H-1 le corrispondenti posizioni sulle singole unità.  
 A differenza dei mercati ad asta implicita come lo SDAC o le IDA, il modello XBID basato su *continuous trading* non garantisce necessariamente la massimizzazione del *social welfare*, ma privilegia velocità, flessibilità operativa e capacità di aggiustamento in tempo reale delle posizioni di mercato.  
 XBID rappresenta oggi uno degli strumenti fondamentali per l’integrazione del mercato elettrico europeo e per la gestione efficiente della crescente produzione da fonti rinnovabili non programmabili.
+
+---
+
+## XBN
+**Significato:** prova
 
 ---
