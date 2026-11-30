@@ -39,6 +39,7 @@
 - [IGCC](#igcc)
 - [IGM](#igm)
 - [IVA](#iva)
+- [JAO](#jao)
 - [LT SM](#lt-sm)
 - [LTA](#lta)
 - [MARI](#mari)
@@ -66,6 +67,8 @@
 - [TERRE](#terre)
 - [TSO](#tso)
 - [TTF](#ttf)
+- [UIOLI](#uioli)
+- [UIOSI](#uiosi)
 - [XBID](#xbid)
 
 ---
@@ -344,6 +347,13 @@ Riflette lo stato del sistema di trasmissione che ci si aspetta, oltre ai livell
 
 ---
 
+## JAO
+**Significato:** Joint Auction Office
+
+Si tratta dell'ente che si occupa di gestire le aste esplicite per l'allocazione della capacità transfrontaliera a lungo termine.
+
+---
+
 ## LT SM
 **Significato:** Long-Term Splitting Methodology
 
@@ -576,7 +586,7 @@ TSO francese.
 ## SAS
 **Significato:** Scheduling Area Schedule
 
-Documento contenente tutte le nomine inserite sul sistema fino a quel momento per la capacità long-term per entrambe le direzioni dell'interconnector preso in considerazione. Viene scambiato tra i due TSO, anche a valle dei mercati successivi, e l'ultimo SAS scambiato conterrà le nomine effetuate su tutti i mercati. Alle 13:00 si invia la copia del SAS scambiato alle 8:30 anche a JAO, con il quale sarà in grado di calcolare l'eventuale remunerazione spettante secondo il meccanismo dello UIOSI.
+Documento contenente tutte le nomine inserite sul sistema fino a quel momento per la capacità per entrambe le direzioni dell'interconnector preso in considerazione. Viene scambiato tra i due TSO, a valle di tutti i mercati, e l'ultimo SAS scambiato conterrà le nomine effetuate su tutti questi. Alle 13:00 si invia la copia del SAS scambiato alle 8:30, relativo alle aste LT, anche a JAO, con il quale sarà in grado di calcolare l'eventuale remunerazione spettante secondo il meccanismo dello UIOSI.
 
 ---
 
@@ -663,6 +673,18 @@ Il gestore del sistema di trasmissione (in inglese Transmission System Operator 
 **Significato:** Technical Task Force
 
 Si tratta di un gruppo di lavoro permanente Italian Border Working Table (IBWT) composto da Terna e i TSO confinanti.
+
+---
+
+## UIOLI
+**Significato:** Use It Or Lose It
+
+---
+
+## UIOSI
+**Significato:** Use It Or Sell It
+
+Nel contesto delle aste a lungo termine, la capacità non nominata viene automaticamente resa disponibile per l’allocazione nel mercato giornaliero, attraverso un’asta esplicita oppure, nel caso dei confini che partecipano al market coupling, attraverso il meccanismo di allocazione implicita. Il titolare della capacità non nominata riceve quindi una remunerazione secondo il meccanismo “**Use It Or Sell It**”. In particolare, nel caso di un’asta giornaliera esplicita, la capacità viene rivenduta al “**Clearing Price**” dell’asta giornaliera e il titolare del PTR riceve tale remunerazione. Nel caso di un confine gestito tramite market coupling, la capacità non nominata viene invece valorizzata sulla base dello spread di prezzo tra le due zone di mercato interessate. In entrambi i casi, l’operatore può quindi confrontare il valore ottenibile dalla capacità attraverso il meccanismo UIOSI con il valore derivante dalla sua nomina e dall’utilizzo della capacità per effettuare il trasferimento di energia.
 
 ---
 
