@@ -34,6 +34,7 @@
 - [GLSK](#glsk)
 - [GME](#gme)
 - [GSK](#gsk)
+- [GTC](#gtc)
 - [IBWT](#ibwt)
 - [IDA](#ida)
 - [IGCC](#igcc)
@@ -58,8 +59,10 @@
 - [RCC](#rcc)
 - [RR](#rr)
 - [RSC](#rsc)
+- [RSMD](#rsmd)
 - [RTE](#rte)
 - [SAS](#sas)
+- [SAX](#sax)
 - [SDAC](#sdac)
 - [SIDC](#sidc)
 - [SOB](#sob)
@@ -69,6 +72,7 @@
 - [TTF](#ttf)
 - [UIOLI](#uioli)
 - [UIOSI](#uiosi)
+- [VP](#vp)
 - [XBID](#xbid)
 
 ---
@@ -305,6 +309,11 @@ Nel contesto del sistema elettrico italiano, il GME svolge l'importante ruolo di
 
 ## GSK
 **Significato:** Generation Shift Key
+
+---
+
+## GTC
+**Significato:** Gate Closure Time
 
 ---
 
@@ -576,6 +585,16 @@ Gli RSC si sono evoluti in Regional Coordination Centers (RCC) in Europa, miglio
 
 ---
 
+## RSMD
+**Significato:** Reporting Status Market Document
+
+File restituiti dalla VP a valle del check che effettua flussi, che attestano sostanzialmente il risultato positivo o negativo del matching tra i due programmi di scambio ricevuti.
+Ne esistono di due tipologie:
+- **SAX Market**: contengono l'aggregazione, per una determinata frontiera/direzione, delle nomine di mercato degli operatori a livello orario;
+- **SAX TSO**: contengono le transazioni TSO-TSO (come le transazioni Over The Counter - OTC).
+
+---
+
 ## RTE
 **Significato:** Réseau de Transport d'Électricité
 
@@ -587,6 +606,13 @@ TSO francese.
 **Significato:** Scheduling Area Schedule
 
 Documento contenente tutte le nomine inserite sul sistema fino a quel momento per la capacità per entrambe le direzioni dell'interconnector preso in considerazione. Viene scambiato tra i due TSO, a valle di tutti i mercati, e l'ultimo SAS scambiato conterrà le nomine effetuate su tutti questi. Alle 13:00 si invia la copia del SAS scambiato alle 8:30, relativo alle aste LT, anche a JAO, con il quale sarà in grado di calcolare l'eventuale remunerazione spettante secondo il meccanismo dello UIOSI.
+
+---
+
+## SAX
+**Significato:** Scheduling Area Exchange
+
+I file inviati dai TSO alla VP che contengono le Net Position derivanti dagli scambi di energiatra Scheduling Area che hanno già subito una verifica bilaterale tra due TSO tramite la procedura di matching.
 
 ---
 
@@ -687,6 +713,13 @@ Nell'ambito delle aste *esplicite* del mercato Daily, quindi riguardanti i soli 
 **Significato:** Use It Or Sell It
 
 Nel contesto delle aste a lungo termine, la capacità non nominata viene automaticamente resa disponibile per l’allocazione nel mercato giornaliero, attraverso un’asta esplicita oppure, nel caso dei confini che partecipano al market coupling, attraverso il meccanismo di allocazione implicita. Il titolare della capacità non nominata riceve quindi una remunerazione secondo il meccanismo “**Use It Or Sell It**”. In particolare, nel caso di un’asta giornaliera esplicita, la capacità viene rivenduta al “**Clearing Price**” dell’asta giornaliera e il titolare del PTR riceve tale remunerazione. Nel caso di un confine gestito tramite market coupling, la capacità non nominata viene invece valorizzata sulla base dello spread di prezzo tra le due zone di mercato interessate. In entrambi i casi, l’operatore può quindi confrontare il valore ottenibile dalla capacità attraverso il meccanismo UIOSI con il valore derivante dalla sua nomina e dall’utilizzo della capacità per effettuare il trasferimento di energia.
+
+---
+
+## VP
+**Significato:** Verification Platform
+
+La Piattaforma ENTSO-E che si occupa di verificare la coerenza dei programmi di scambio (Net Position Import/Export) inviati a livello europeo, gestita e mantenuta dal TSO tedesco Amprion proprio al fine di monitorare il flusso commerciale dell'energia tra i vari border. Raccogliendo a livello Europeo i SAX inviati dai TSO tramite canale ECP la VP può effettuare un check sui flussi e restituire un file denominato "**Reporting Status Market Document**" (**RSMD**), che attesta sostanzialmente il risultato positivo o negativo del matching tra i due programmi di scambio ricevuti.
 
 ---
 
