@@ -679,6 +679,8 @@ Si tratta di un gruppo di lavoro permanente Italian Border Working Table (IBWT) 
 ## UIOLI
 **Significato:** Use It Or Lose It
 
+Nell'ambito delle aste *esplicite* del mercato Daily, quindi riguardanti i soli confini che **non partecipano al market coupling**, è il meccanismo secondo il quale la capacità acquistata *non nominata* viene semplicemente persa dall'operatore di mercato.
+
 ---
 
 ## UIOSI
