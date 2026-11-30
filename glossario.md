@@ -613,6 +613,7 @@ Documento contenente tutte le nomine inserite sul sistema fino a quel momento pe
 **Significato:** Scheduling Area Exchange
 
 I file inviati dai TSO alla VP che contengono le Net Position derivanti dagli scambi di energiatra Scheduling Area che hanno già subito una verifica bilaterale tra due TSO tramite la procedura di matching.
+Il processo di invio dei SAX avviene quindi a valle dei processi di matching dei SAS nei vari timeframe (Daily, Intraday e XBID), per cui il primo scambio avviene proprio in questo momento della giornata.
 
 ---
 
