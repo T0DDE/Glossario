@@ -75,6 +75,7 @@
 - [TTF](#ttf)
 - [UIOLI](#uioli)
 - [UIOSI](#uiosi)
+- [US](#us)
 - [VP](#vp)
 - [XBID](#xbid)
 
@@ -263,6 +264,24 @@ Il tempo che trascorre tra la comunicazione degli esiti all'operatore e la piena
 
 ## FB
 **Significato:** Flow Based
+
+Modello di calcolo della capacità disponibile. Il modello Flow-Based supera la semplificazione dei confini commerciali individuali posta dal modello NTC/ATC, modellando direttamente i vincoli fisici sugli elementi critici della rete con contingenze (*Critical Network Elements with Contingencies* - CNEC) in funzione delle *Net Positions* delle singole zone di mercato. 
+
+Invece di assegnare un limite prefissato a ciascuna linea di confine, il modello Flow-Based fornisce all'algoritmo di accoppiamento del mercato (come Euphemia nello SDAC) un dominio di capacità definito da due componenti matematiche fondamentali:
+
+1. **Power Transfer Distribution Factor** (**PTDF**): È una matrice di coefficienti di sensibilità elettrica che indica quanta quota di energia (in MWh o MW) va a caricare un determinato ramo critico della rete per effetto di una variazione unitaria della posizione netta di una specifica zona di mercato.
+
+2. **Remaining Available Margin** (**RAM**): Rappresenta il margine di capacità fisica residua (espresso in MW) effettivamente ancora disponibile su quello specifico ramo critico per ospitare gli scambi commerciali.
+
+Formalmente, il vincolo che il mercato deve rispettare per evitare congestioni fisiche si esprime attraverso la seguente disequazione matriciale:
+
+$$
+PTDF \cdot nex \leq RAM
+$$
+
+dove **nex** rappresenta il vettore delle posizioni nette delle zone di mercato appartenenti alla regione di calcolo della capacità. 
+
+Mentre il modello NTC stabilisce un "tetto" preventivo ai soli scambi di confine, il calcolo Flow-Based consente all'algoritmo di mercato di allocare l'energia in modo flessibile ed efficiente su tutta la rete europea, occupando la capacità fisica reale fin dove la stabilità dell'infrastruttura lo consente.
 
 ---
 
@@ -481,6 +500,8 @@ Un NEMO è un'entità designata per svolgere compiti relativi a SDAC o SIDC. I N
 
 ## NTC
 **Significato:** Net Transfer Capacity
+
+Modello di calcolo della capacità disponibile. Nel modello NTC/ATC, le zone di mercato (*bidding zones*) sono modellate come nodi collegati tra loro da linee di interconnessione commerciali indipendenti (*interconnectors*). La capacità fisica disponibile viene semplificata definendo un limite massimo espresso in MW (l'ATC) per ciascun confine bilaterale e in ciascuna direzione di flusso. Questa rappresentazione "a tubi indipendenti" non considera che l'energia elettrica non segue le sole rotte commerciali stabilite, ma si distribuisce su tutti i rami della rete magliata in base alle leggi di Kirchhoff (generando i cosiddetti loop flows o flussi paralleli). Di conseguenza, per garantire l'esercizio in sicurezza della rete (analisi N e N-1), i TSO sono spesso costretti ad applicare margini cautelativi e a ridurre preventivamente i valori di NTC sui singoli confini, limitando potenzialmente la capacità effettivamente offerta al mercato.
 
 ---
 
@@ -748,6 +769,13 @@ Nell'ambito delle aste *esplicite* del mercato Daily, quindi riguardanti i soli 
 **Significato:** Use It Or Sell It
 
 Nel contesto delle aste a lungo termine, la capacità non nominata viene automaticamente resa disponibile per l’allocazione nel mercato giornaliero, attraverso un’asta esplicita oppure, nel caso dei confini che partecipano al market coupling, attraverso il meccanismo di allocazione implicita. Il titolare della capacità non nominata riceve quindi una remunerazione secondo il meccanismo “**Use It Or Sell It**”. In particolare, nel caso di un’asta giornaliera esplicita, la capacità viene rivenduta al “**Clearing Price**” dell’asta giornaliera e il titolare del PTR riceve tale remunerazione. Nel caso di un confine gestito tramite market coupling, la capacità non nominata viene invece valorizzata sulla base dello spread di prezzo tra le due zone di mercato interessate. In entrambi i casi, l’operatore può quindi confrontare il valore ottenibile dalla capacità attraverso il meccanismo UIOSI con il valore derivante dalla sua nomina e dall’utilizzo della capacità per effettuare il trasferimento di energia.
+
+---
+
+## US
+**Significato:** Unit Schedules
+
+File che figurano tra gli esiti di mercato, che compendiano le allocazioni implicite di capacità ed energia effettuate sulle frontiere partecipanti al Market Coupling. In particolare, per ciascuna UPV e UCV associata ai risultati impliciti dei diversi time-frame (distinte da una codifica alfabetica di riferimento) e per ciascuno dei 96 quarti d'ora della giornata, vengono riportati i MWh di capacità allocata e contestuale energia transitante. A tali  file si affiancano i file noti come **prenomine di emergenza**, configurabili come Unit Schedule estese: oltre a includere integralmente il contenuto di queste ultime, esse recepiscono le movimentazioni sulle unità yearly e monthly di natura esplicita, afferenti agli operatori svizzeri e montenegrini che hanno acquisito energia in tale modalità, oltre che i transiti interni sulle UP e UC fisiche comprese nel nostro territorio. Una volta recepiti gli esiti del mercato SDAC/MGP, avviene la generazione automatica delle nomine cross-border da inviare agli altri TSO, proprio basata sulle Unit Schedule appena ricevute da MIDA.
 
 ---
 
