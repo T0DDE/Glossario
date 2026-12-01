@@ -37,6 +37,7 @@
 - [GSK](#gsk)
 - [GTC](#gtc)
 - [IBWT](#ibwt)
+- [ID](#id)
 - [IDA](#ida)
 - [IGCC](#igcc)
 - [IGM](#igm)
@@ -330,6 +331,20 @@ Nel contesto del sistema elettrico italiano, il GME svolge l'importante ruolo di
 
 ## IBWT
 **Significato:** Italian Border Working Table
+
+---
+
+## ID
+**Significato:** Intra Day
+
+ Sono aste esplicite di capacità che affiancano il mercato dell'energia infragiornaliero, e interessano il solo border Svizzero.
+  Sono due:
+
+- **ID1**: intorno alle 15:10 del D-1 Terna e Swissgrid inviano l’ATC a JAO che, una volta verificata la coerenza tra i dati ricevuti con un processo di matching, utilizzerà questa capacità per girare l’asta alle 16:15. I risultati arrivano intorno alle 16:36, con Terna che alle 16:50 valuta e invia i margini relativi a quest’asta al GME; dalle 17 si apre il gate di nomina, che si chiude alle 22:35 quando viene eseguito il processo di matching delle nomine tra i due TSO, tra le 22:35 e le 22:50;
+
+- **ID2**: la mattina successiva (giorno di flusso D), alle 8:50 i due TSO inviano la capacità di trasporto disponibile a JAO e, in modo del tutto equivalente a quanto visto per la ID1, alle 9:30 circa questi girerà l’asta. La ricezione dei risultati d’asta avviene di norma alle 9:36, con Terna che entro le 10:00 calcola ed invia i margini relativi a quest’asta al GME.
+
+Gli operatori Svizzeri che partecipano alle aste esplicite, dopo aver acquistato capacità nell’asta Daily, di norma acquistano l’energia che hanno diritto a nominare nel MGP. Tuttavia, è possibile acquistare l’energia o parte di essa anche durante i mercati successivi, comprese le IDA. I MWh che vengano acquistati sulle IDA sono comunque, in questo caso, tecnicamente utili a coprire il margine residuo dall’asta daily. Durante l’intervallo di nomina della ID1 l’operatore svizzero può nominare la capacità acquistata in tale asta, dopodiché l’energia con la quale intende adempiere a tali nomine la potrà acquistare tranquillamente nelle aste IDA2 e IDA3, o su XBID. Stessa cosa avviene per ID2. Chiaramente l’energia potrà essere acquista solo su mercati successivi a ogni asta (quindi IDA3 e XBID in questo caso).
 
 ---
 
