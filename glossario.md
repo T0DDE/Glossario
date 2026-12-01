@@ -13,6 +13,7 @@
 - [BZB](#bzb)
 - [CACM](#cacm)
 - [CBEX](#cbex)
+- [CBS](#cbs)
 - [CCM](#ccm)
 - [CCR](#ccr)
 - [CID](#cid)
@@ -162,6 +163,14 @@ Si calcola sottraendo alla NTC il flusso netto delle nomine di import ed export 
 
 ---
 
+## CBS
+**Significato:** Cross Border Schedule
+
+La capacità già allocata corrispondente al programma netto risultante dalle nomine appena effettuate, inviata una volta sola nell'arco della giornata, nella fase antecedente alla prima asta infragiornaliera implicita; le fasi infraiornaliere successive, svolgendosi interamente entro la CMM, non richiedono un nuovo invio, mentre l'NTC continua a essere ritrasmesso a ogni asta infragiornaliera, per recepire eventuali aggiornamenti intervenuti nel frattempo.
+Con l'invio di NTC e CBS alla CMM si chiude, di fatto, la giornata Day-Ahead e si apre la fase infragiornaliera.
+
+---
+
 ## CCM
 **Significato:** Capacity Calculation Methodology
 
@@ -183,6 +192,8 @@ Sono definite nell'articolo 2 del regolamento CACM come quelle "aree geografiche
 
 ## CMM
 **Significato:** Capacity Management Module
+
+Si tratta della piattaforma europea su cui si svolgono i mercati infragiornalieri, distinta dal GME che gestisce l'MGP.
 
 ---
 
