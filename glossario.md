@@ -37,6 +37,7 @@
 - [GSK](#gsk)
 - [GTC](#gtc)
 - [IBWT](#ibwt)
+- [ICCA](#icca)
 - [ID](#id)
 - [IDA](#ida)
 - [IGCC](#igcc)
@@ -351,6 +352,29 @@ Nel contesto del sistema elettrico italiano, il GME svolge l'importante ruolo di
 
 ## IBWT
 **Significato:** Italian Border Working Table
+
+---
+
+## ICCA
+**Significato:** Intraday Continuous Capacity Allocation
+
+Poiché al momento la Svizzera partecipa ai mercati intraday con le aste esplicite ID1 e ID2 ma non è partecipe al market coupling, non ha ancora la possibilità di avvicinarsi ulteriormente al momento di flusso (vero al momento in cui sto scrivendo - 11/2026 - aggiorna questa voce sennò!) tramite una trattazione continua analoga a quella dell’XBID.
+
+Per coprire questo time-frame occorre quindi uno strumento apposito, e a questo scopo nasce la **ICCA**, un mercato di capacità a trattazione continua con il border Svizzero che si avvicini il più possibile al tempo reale (gli operatori potranno acquistare capacità per una determinata MTU fino a 1h prima rispetto all’ora di delivery). 
+
+La struttura del processo ICCA è molto simile a quella del mercato a trattazione continua XBID:
+
+1) Acquisizione delle informazioni dalla piattaforma centrale (come con la ricezione degli XBN nel caso XBID);
+2) Nomina automatica (da parte di Terna; la Svizzera ammette la possibilità di inserire nomine manualmente);
+3) Matching delle nomine con SwissGrid:
+	a. Creazione CAS
+	b. Invio CAS e ricezione ACK
+	c. Ricezione CAS e invio ACK
+	d. Matching CAS
+4) Generazione e invio dei margini;
+5) Matching dei SAX.
+
+Mentre i CAS normalmente contengono tutte le nomine della giornata fino al momento dell’invio, nel caso del processo ICCA *non devono essere presenti* le nomine relative ad allocazioni ICCA precedenti, in quanto la piattaforma le conterebbe erroneamente due volte.
 
 ---
 
