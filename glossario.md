@@ -67,6 +67,7 @@
 - [SAX](#sax)
 - [SDAC](#sdac)
 - [SIDC](#sidc)
+- [SM](#sm)
 - [SOB](#sob)
 - [SOGL](#sogl)
 - [TERRE](#terre)
@@ -678,6 +679,13 @@ Il SIDC si articola in due componenti principali:
   A differenza del continuous trading, il meccanismo d’asta mira alla massimizzazione del *social welfare*.  
 Nel contesto italiano, gli operatori possono sottomettere al SIDC offerte per portafoglio e sono tenuti a nominare entro H-1 le corrispondenti posizioni sulle singole unità.  
 Il SIDC rappresenta uno degli strumenti fondamentali dell’integrazione del mercato elettrico europeo, contribuendo alla sicurezza del sistema, alla flessibilità operativa e all’integrazione delle energie rinnovabili.
+
+---
+
+## SM
+**Significato:** Shipping Module
+
+Uno dei tre moduli fondamentali integrati dal sistema XBID, insieme a SOB e CMM. Si occupa di calcolare gli scambi fisici di energia risultanti dalle transazioni finanziarie, comunicando i programmi netti (*Scheduled Exchanges*) ai vari TSO. È la piattaforma del CMM da cui ci arrivano i risultati delle allocazioni avvenute in acquisto e vendita su XBID ogni quarto d’ora. Per la precisione, dallo SM, vengono inviati file di tipo XBN, che si aggiornano ogni quarto d’ora, direttamente a MIDA su dei task appositi per la loro ricezione, attraverso un canale SFTP (qualora questo canale fallisse, si ricadrebbe sul canale di backup, ovvero l’invio via e-mail). Successivamente, sarà MIDA a caricare a database questi file, in modo che diventino reperibili su DAMAS via web service.
 
 ---
 
