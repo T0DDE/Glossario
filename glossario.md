@@ -25,6 +25,7 @@
 - [DACC](#dacc)
 - [DBMS](#dbms)
 - [DQC](#dqc)
+- [ERD](#erd)
 - [EUPHEMIA](#euphemia)
 - [FAT](#fat)
 - [FB](#fb)
@@ -266,6 +267,17 @@ Un esempio di Relationship può essere quello che lega la Table "Utenti" alla Ta
 
 ## DQC
 **Significato:** Data Quality Check
+
+---
+
+## ERD
+**Significato:** Entity Relationship Diagram
+
+Un diagramma entità relazione è una rappresentazione visiva di come gli elementi di un DB si relazionano tra loro. Sono un tipo specializzato di diagramma di flusso che spiega i tipi di relazione tra diverse entità all'interno di un sistema. Utilizzano un insieme definito di simboli, tra cui rettangoli, ovali e rombi, e li collegano con linee di connessione.
+
+Nell'ambito del modello relazionale di progettazione del DB, gli ERD stabiliscono come sono collegate le varie voci. Gli ERD sono un modello di dati di alto livello, che pone le basi per una progettazione e un'analisi del DB più avanzate.
+
+Inoltre, la modellazione delle relazioni tra entità può aiutare a distillare narrazioni e insight da una raccolta apparentemente eterogenea di punti di dati.
 
 ---
 
