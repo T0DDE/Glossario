@@ -258,6 +258,10 @@ Un software che permette di creare, organizzare, interrogare e gestire uno o pi�
 - **Non relazionali** (**NoSQL**): usano modelli flessibili come documenti, chiave-valore, grafi o colonne (es. MongoDB, Cassandra);
 - **Specializzati e moderni**: includono database a serie temporali, orientati agli oggetti, multi-modello e database vettoriali per l'intelligenza artificiale.
 
+Nota: se è vero che Relation=Table, non bisogna confondere Relations con Relationships, che sono le connessioni che uniscono due Relations, o Tables. L'integrità di un DB è data proprio dal "salvaguardare" tali connessioni. Il design del DB deve proteggerne l'integrità.
+
+Un esempio di Relationship può essere quello che lega la Table "Utenti" alla Table "Orders": uno User può voler sottomettere un Order, e questa è la connessione che lega le due tabelle.
+
 ---
 
 ## DQC
