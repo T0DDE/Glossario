@@ -23,6 +23,7 @@
 - [CVA](#cva)
 - [CZC](#czc)
 - [DACC](#dacc)
+- [DBMS](#dbms)
 - [DQC](#dqc)
 - [EUPHEMIA](#euphemia)
 - [FAT](#fat)
@@ -235,6 +236,27 @@ Durante l'esecuzione delle CRIDA, il *continuous trading* viene interrotto.
 **Significato:** Day Ahead Capacity Calculation
 
 Il processo di calcolo della capacità che si avvia nel D-2 e determina l'NTC per le frontiere: FR-IT, CH-IT, AT-IT, e SI-IT, che verrà utilizzato per il mercato MGP.
+
+---
+
+## DBMS
+**Significato:** DataBase Management System
+
+Un software che permette di creare, organizzare, interrogare e gestire uno o più database in modo sicuro ed efficiente, facendo da intermediario tra gli utenti o le applicazioni, e i dati archiviati.
+
+# Funzioni principali:
+
+- **Manipolazione e interrogazione°°: consente di leggere, inserire, aggiornare ed eliminare dati tramite linguaggi dedicati (come SQL);
+  - **Gestione delle transazioni** (**ACID**): garantisce atomicità, consistenza, isolamento e durabilità delle operazioni, anche in caso di accessi simultanei o guasti;
+- **Sicurezza e controllo accessi**: gestisce utenti, permessi e autenticazione per proteggere i dati;
+- **Affidabilità e ripristino**: include strumenti di backup, log e recovery per evitare perdite di dati;
+- **Ottimizzazione e scalabilità**: usa indici, cache e partizionamento per migliorare le prestazioni.
+
+# Principali tipologie ed esempi:
+
+- **Relazionali** (**RDBMS**): organizzano i dati in tabelle collegate tra loro (es. PostgreSQL, MySQL, Oracle Database, Microsoft SQL Server). Si noti che Relations = Tables, le relazioni non sono altro che le tabelle;
+- **Non relazionali** (**NoSQL**): usano modelli flessibili come documenti, chiave-valore, grafi o colonne (es. MongoDB, Cassandra);
+- **Specializzati e moderni**: includono database a serie temporali, orientati agli oggetti, multi-modello e database vettoriali per l'intelligenza artificiale.
 
 ---
 
