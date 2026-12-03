@@ -16,6 +16,7 @@
 - [CBS](#cbs)
 - [CCM](#ccm)
 - [CCR](#ccr)
+- [CCT](#cct)
 - [CID](#cid)
 - [CMM](#cmm)
 - [CNEC](#cnec)
@@ -188,6 +189,11 @@ Metodologia di calcolo della capacità disponibile tra i Paesi (nel lungo termin
 **Significato:** Capacity Calculation Region
 
 Sono definite nell'articolo 2 del regolamento CACM come quelle "aree geografiche in cui viene applicato un calcolo di capacità coordinato". Il CCR definisce quindi il set di Bidding Zone Borders (BZB) tra i quali i compiti di calcolo della capacità sono coordinati dai TSO.
+
+---
+
+## CCT
+**Significato:** Capacity Contract Type
 
 ---
 
