@@ -26,6 +26,7 @@
 - [DACC](#dacc)
 - [DBMS](#dbms)
 - [DQC](#dqc)
+- [DSC](#dsc)
 - [ERD](#erd)
 - [EUPHEMIA](#euphemia)
 - [FAT](#fat)
@@ -52,10 +53,12 @@
 - [MARI](#mari)
 - [MEAS](#meas)
 - [MFRR](#mfrr)
+- [MOA](#moa)
 - [MTU](#mtu)
 - [NEMO](#nemo)
 - [NPF](#npf)
 - [NTC](#ntc)
+- [ORD](#ord)
 - [PICASSO](#picasso)
 - [PTDF](#ptdf)
 - [PTE](#pte)
@@ -274,6 +277,11 @@ Un esempio di Relationship può essere quello che lega la Table "Utenti" alla Ta
 
 ## DQC
 **Significato:** Data Quality Check
+
+---
+
+## DSC
+**Significato:** Dispacciamento e Conduzione
 
 ---
 
@@ -548,6 +556,11 @@ Le mFRR rappresentano uno degli strumenti fondamentali della gestione operativa 
 
 ---
 
+## MOA
+**Significato:** Market Operation, Adequacy and Analysis
+
+---
+
 ## MTU
 **Significato:** Market Time Unit
 
@@ -571,6 +584,11 @@ Un NEMO è un'entità designata per svolgere compiti relativi a SDAC o SIDC. I N
 **Significato:** Net Transfer Capacity
 
 Modello di calcolo della capacità disponibile. Nel modello NTC/ATC, le zone di mercato (*bidding zones*) sono modellate come nodi collegati tra loro da linee di interconnessione commerciali indipendenti (*interconnectors*). La capacità fisica disponibile viene semplificata definendo un limite massimo espresso in MW (l'ATC) per ciascun confine bilaterale e in ciascuna direzione di flusso. Questa rappresentazione "a tubi indipendenti" non considera che l'energia elettrica non segue le sole rotte commerciali stabilite, ma si distribuisce su tutti i rami della rete magliata in base alle leggi di Kirchhoff (generando i cosiddetti loop flows o flussi paralleli). Di conseguenza, per garantire l'esercizio in sicurezza della rete (analisi N e N-1), i TSO sono spesso costretti ad applicare margini cautelativi e a ridurre preventivamente i valori di NTC sui singoli confini, limitando potenzialmente la capacità effettivamente offerta al mercato.
+
+---
+
+## ORD
+**Significato:** Operations Rete e Dispacciamento
 
 ---
 
