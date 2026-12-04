@@ -20,6 +20,7 @@
 - [CID](#cid)
 - [CMM](#cmm)
 - [CNEC](#cnec)
+- [CNF](#cnf)
 - [CRIDA](#crida)
 - [CVA](#cva)
 - [CZC](#czc)
@@ -217,6 +218,13 @@ Si tratta della piattaforma europea su cui si svolgono i mercati infragiornalier
 **Significato:** Critical Network Elements and Contingenties
 
 Lista di elementi "critici" della rete (e contingenze N-1). Elementi rilevanti della rete per scambi cross-zonali.
+
+---
+
+## CNF
+**Significato:** Confirmation File
+
+Oltre agli ACK e il matching dei file, l'altro TSO deve mandare un file con le nomine ufficialmente confermate, e che non hanno più bisogno di revisione, o nomine ancora non confermate, e ancora revisionabili, etc. Fondamentalmente è un po' una complicazione, che compare soprattutto nelle fase esplicite, per verificare quello che fanno gli operatori (non hanno nomine automatiche).
 
 ---
 
