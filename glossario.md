@@ -82,6 +82,7 @@
 - [TERRE](#terre)
 - [TSO](#tso)
 - [TTF](#ttf)
+- [UAT](#uat)
 - [UIOLI](#uioli)
 - [UIOSI](#uiosi)
 - [US](#us)
@@ -860,6 +861,13 @@ Il gestore del sistema di trasmissione (in inglese Transmission System Operator 
 **Significato:** Technical Task Force
 
 Si tratta di un gruppo di lavoro permanente Italian Border Working Table (IBWT) composto da Terna e i TSO confinanti.
+
+---
+
+## UAT
+**Significato:** User Acceptance Test
+
+Sono test eseguiti dagli utenti finali per verificare che un software soddisfi i requisiti richiesti prima della messa in esercizio.
 
 ---
 
