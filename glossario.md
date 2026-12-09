@@ -212,6 +212,8 @@ Sono definite nell'articolo 2 del regolamento CACM come quelle "aree geografiche
 
 Si tratta della piattaforma europea su cui si svolgono i mercati infragiornalieri, distinta dal GME che gestisce l'MGP.
 
+È il sistema che calcola e aggiorna in tempo reale la capacità di transito residua. Viene interrogato e modificato sia dopo ogni singola transazione commerciale conclusa nel SOB, sia in base alle istruzioni inviate direttamente dai TSO (Terna, ad esempio, comunica con il CMM tramite il proprio sistema MIDA). È la piattaforma su cui gira XBID, e presenta un ambiente di debug per tale mercato. È in contatto con EUPHEMIA, e blocca le contrattazioni Intraday XBID da 20 minuti prima dell’inizio, a 20 minuti dopo la conclusione delle IDA (tramite il cosiddetto IDA halt).
+
 ---
 
 ## CNEC
