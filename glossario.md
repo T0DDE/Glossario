@@ -4,6 +4,7 @@
 
 - [AAC](#aac)
 - [AC](#ac)
+- [ADMIE](#admie)
 - [AFRR](#afrr)
 - [AMR](#amr)
 - [APG](#apg)
@@ -102,6 +103,13 @@ La quota di capacità di trasmissione su una linea di interconnessione che è gi
 
 Si tratta di un vincolo sulla somma totale dell’importazione di energia dalla frontiera NORD in determinate ore di determinate giornate. Questo vincolo è particolarmente importante in giornate di produzione da rinnovabili molto forte, associate a bassi carichi (tipicamente giornate primaverili, e in particolare domeniche e festivi). Si sceglie di non approfittare della convenienza dell’import dall’estero, per non dover spegnere alcune centrali fondamentali che servono a garantire la sicurezza della rete e la regolazione della frequenza.
 Fisicamente, l’AC rappresenta il quantitativo massimo totale di energia che può essere importato attraverso i border dell’Italy North in ciascuna MTU.
+
+---
+
+## ADMIE
+**Significato:** Anexártitos Diacheiristís Metaforás Ilektrikís Enérgeias
+
+Trasmission System Operator Greco
 
 ---
 
