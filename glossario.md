@@ -81,6 +81,7 @@
 - [SOGL](#sogl)
 - [TERRE](#terre)
 - [TSO](#tso)
+- [TSP](#tsp)
 - [TTF](#ttf)
 - [UAT](#uat)
 - [UIOLI](#uioli)
@@ -854,6 +855,11 @@ Il progetto contribuisce:
 **Significato:** Transmission System Operator
 
 Il gestore del sistema di trasmissione (in inglese Transmission System Operator o TSO) è un ente preposto alla trasmissione dell'energia sotto forma di gas naturale o di energia elettrica, usando opportune infrastrutture, a livello nazionale o regionale.
+
+---
+
+## TSP
+**Significato:** Tecnologie Sviluppo e Processi
 
 ---
 
