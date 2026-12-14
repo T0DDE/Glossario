@@ -26,6 +26,7 @@
 - [CVA](#cva)
 - [CZC](#czc)
 - [DACC](#dacc)
+- [DBAG](#dbag)
 - [DBMS](#dbms)
 - [DQC](#dqc)
 - [DSC](#dsc)
@@ -267,6 +268,13 @@ Durante l'esecuzione delle CRIDA, il *continuous trading* viene interrotto.
 **Significato:** Day Ahead Capacity Calculation
 
 Il processo di calcolo della capacità che si avvia nel D-2 e determina l'NTC per le frontiere: FR-IT, CH-IT, AT-IT, e SI-IT, che verrà utilizzato per il mercato MGP.
+
+---
+
+## DBAG
+**Significato:** Deutsche Borse Group
+
+Uno dei principali gruppi finanziari e gestori di infrastrutture di mercato al mondo. Operando attraverso la EEX Group, una controllata che costituisce la prima borsa elettrica al mondo per volumi negoziati, opera nel settore dei mercati elettrici ed energetici.
 
 ---
 
