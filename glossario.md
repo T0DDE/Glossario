@@ -943,6 +943,6 @@ XBID rappresenta oggi uno degli strumenti fondamentali per l’integrazione del 
 ## XBN
 **Significato:** Non Definito
 
-File contenente i risultati di XBID a partire dai qquali generiamo le nomine automatiche.
+Documento che contiene le allocazioni su XBID per un determinato quarto d'ora.
 
 ---
