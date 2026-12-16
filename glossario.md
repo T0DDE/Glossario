@@ -30,6 +30,7 @@
 - [DBMS](#dbms)
 - [DQC](#dqc)
 - [DSC](#dsc)
+- [ECP](#ecp)
 - [ERD](#erd)
 - [EUPHEMIA](#euphemia)
 - [FAT](#fat)
@@ -310,6 +311,18 @@ Un esempio di Relationship può essere quello che lega la Table "Utenti" alla Ta
 
 ## DSC
 **Significato:** Dispacciamento e Conduzione
+
+---
+
+## ECP
+**Significato:** Energy Communication Platform
+
+È una piattaforma di comunicazione utilizzata nel settore elettrico europeo per lo scambio sicuro e standardizzato di dati tra sistemi informatici, in particolare tra TSO (Transmission System Operator).
+
+ECP permette di:
+- **Inviare e ricevere dati** tra Terna e altri operatori del sistema elettrico.
+- **Automatizzare lo scambio di messaggi** tra applicativi.
+- **Garantire comunicazioni sicure e tracciabili.**
 
 ---
 
