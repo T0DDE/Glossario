@@ -945,4 +945,16 @@ XBID rappresenta oggi uno degli strumenti fondamentali per l’integrazione del 
 
 Documento che contiene le allocazioni su XBID per un determinato quarto d'ora.
 
+Nel contesto di XBID (Cross-Border Intraday), XBN è il nome del file utilizzato per comunicare gli scambi transfrontalieri risultanti dalla contrattazione continua.
+
+Secondo la procedura operativa Terna IO411DC, paragrafo 10.4.8:
+
+- **Origine**: il file viene inviato dalla piattaforma XBID tramite CMM (Capacity Management Module).
+- **Frequenza**: ogni 15 minuti, circa un minuto dopo la fine del quarto d'ora.
+- **Contenuto**: gli scambi sulle frontiere elettriche interessate.
+- **Formato**: AAAAMMGG_XBN_ZONA1ZONA2_NNN.xml
+- **Elaborazione**: DAMAS confronta i valori con quelli ricevuti dai TSO confinanti attraverso il processo di *matching*.
+
+**In sintesi**: XBN identifica il file degli scambi XBID, ma non sono sicuro che sia un acronimo né quale sia la sua eventuale espansione letterale.
+
 ---
